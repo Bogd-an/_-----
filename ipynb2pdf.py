@@ -63,7 +63,7 @@ def convert_all_ipynb_to_pdf_no_execute():
         cmd = [
             'jupyter', 'nbconvert',
             '--to', 'webpdf',  # Змінено з 'pdf'
-            # '--no-input',  # ПРИХОВУЄ КОД! ВИДАЛИТИ для показу коду
+            # '--no-input',  # ПРИХОВУЄ КОДу
             '--no-prompt',
             '--allow-chromium-download',  # Додано для webpdf
             ipynb
